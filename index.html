@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PatrolMap – Privacy Policy &amp; Support</title>
+<title>StreetAware – Privacy Policy &amp; Support</title>
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -39,7 +39,7 @@
 <body>
 
 <h1>StreetAware</h1>
-<p class="meta">Privacy Policy &amp; Support · Effective 11/26/2026</p>
+<p class="meta">Privacy Policy &amp; Support · Effective 12/17/2026</p>
 
 <nav>
   <a href="#privacy">Privacy Policy</a>
@@ -50,9 +50,9 @@
 
 <h2 id="privacy">Privacy Policy</h2>
 
-<p>PatrolMap ("the app") is developed by Grant Clute ("I", "me"). This policy explains what
+<p>StreetAware ("the app") is developed by Grant Clute ("I", "me"). This policy explains what
 information the app uses and how. In short: <strong>the app does not collect, store, or share
-your personal information or location history.</strong></p>
+your personal information or location history, and I never receive your location.</strong></p>
 
 <h3>Information the app does not collect</h3>
 <p>The app has no accounts, no sign-in, no analytics, no advertising, and no tracking.
@@ -60,19 +60,30 @@ I do not receive, store, or have access to your location, your movements, or any
 personal information from the app.</p>
 
 <h3>Location</h3>
-<p>With your permission, the app uses your device's location while the app is open to show
-where you are on the map and to display your current street, estimated address and block,
-ZIP code, city, speed, and direction of travel.</p>
+<p>With your permission, the app uses your device's location to show where you are on the map,
+to display your current street, estimated address and block, ZIP code, city, speed, and
+direction of travel, and to give turn-by-turn directions.</p>
 <ul>
   <li>Your location is processed on your device and is <strong>not saved</strong> as a history.</li>
-  <li>To look up the nearest address, the app sends your current coordinates to
-      <strong>Apple's mapping service</strong> using Apple's built-in iOS features. These requests
-      are handled by Apple under
+  <li>The app uses location while it is open, and also in the background while it is connected
+      to CarPlay or giving turn-by-turn directions, so the car screen and spoken directions keep
+      working when your iPhone is locked. iOS shows a location indicator while this happens.</li>
+  <li>To look up the nearest address, search for a destination, and plan a route, the app sends
+      the relevant location or search text to <strong>Apple's mapping service</strong> using
+      Apple's built-in iOS features. These requests are handled by Apple under
       <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. I do not receive them.</li>
-  <li>The app stops using location when it is not on screen.</li>
   <li>You can change or revoke location permission at any time in
       <em>Settings → Privacy &amp; Security → Location Services</em>.</li>
 </ul>
+
+<h3>Map display (OpenFreeMap)</h3>
+<p>On the CarPlay screen, the app's map is drawn from map data provided by
+<a href="https://openfreemap.org/">OpenFreeMap</a>, a free public map service. To show the map,
+your device downloads map tiles for the area being displayed. Like any website request, this
+reveals your device's internet (IP) address and the general area of the map being viewed to
+OpenFreeMap. <strong>Your GPS coordinates, speed, and route are not sent.</strong> OpenFreeMap has
+no accounts and does not use cookies. You can switch the CarPlay screen back to Apple's map in
+<em>Settings → Display → CarPlay screen → New map</em>.</p>
 
 <h3>Mile marker data</h3>
 <p>If you choose to download mile markers, the app requests the statewide list of highway
@@ -81,9 +92,19 @@ reference posts from the Iowa Department of Transportation's public data service
 so it works offline, and you can delete it in the app's settings.</p>
 
 <h3>Information stored on your device</h3>
-<p>The app stores your settings (such as colors and display options) and any downloaded mile
-marker data <strong>only on your device</strong>. This information is not sent to me. Deleting
-the app removes it.</p>
+<p>The following is stored <strong>only on your device</strong> and is never sent to me:</p>
+<ul>
+  <li>Your settings (such as colors and display options).</li>
+  <li>Downloaded mile marker data.</li>
+  <li>Favorite destinations you choose to save.</li>
+  <li>Recent destinations — <strong>only if you turn this on</strong> (it is off by default). Up to
+      10 are kept; turning the setting off erases them.</li>
+</ul>
+<p>Deleting the app removes all of it.</p>
+
+<h3>Temporary map pins</h3>
+<p>Pins you drop on the map (for example "Return later") are kept in memory only. They are
+never saved to storage and disappear when the app is closed.</p>
 
 <h3>Copying coordinates</h3>
 <p>If you choose to copy your coordinates, they are placed on your device's clipboard. The app
@@ -91,7 +112,8 @@ does not send them anywhere.</p>
 
 <h3>Third parties</h3>
 <ul>
-  <li><strong>Apple</strong> provides maps and address lookups through iOS.</li>
+  <li><strong>Apple</strong> provides maps, address lookups, destination search, and routes through iOS.</li>
+  <li><strong>OpenFreeMap</strong> provides map tiles for the CarPlay map (see "Map display" above).</li>
   <li><strong>Iowa Department of Transportation</strong> provides public mile marker data
       (only when you choose to download it; no location is sent).</li>
 </ul>
@@ -112,16 +134,18 @@ effective date.</p>
 
 <h2 id="support">Support</h2>
 
-<p>PatrolMap provides at-a-glance location awareness for public safety and field personnel:
+<p>StreetAware provides at-a-glance location awareness for public safety and field personnel:
 a map that follows you, your current street, estimated address and block, ZIP code, city,
-speed, direction of travel, and highway mile markers — without needing a destination.</p>
+speed, direction of travel, and highway mile markers — without needing a destination. It also
+gives turn-by-turn directions on your iPhone and in CarPlay.</p>
 
 <div class="note">
-  <strong>Important:</strong> Street names, addresses, blocks, ZIP codes, cities, and mile
-  markers are <strong>estimates</strong> from map data and GPS, and they can be wrong. Always
-  verify a location before relying on it for dispatch, reporting, or emergency response.
+  <strong>Important:</strong> Street names, addresses, blocks, ZIP codes, cities, house numbers,
+  mile markers, and directions are <strong>estimates</strong> from map data and GPS, and they can
+  be wrong. Always verify a location before relying on it for dispatch, reporting, or emergency
+  response, and follow posted signs and traffic laws over the app's directions.
   Set up the app before you start moving, or have a passenger operate it.
-  PatrolMap is not affiliated with or endorsed by any government agency or police department.
+  StreetAware is not affiliated with or endorsed by any government agency or police department.
 </div>
 
 <h3>Frequently asked questions</h3>
@@ -133,11 +157,40 @@ Tap <em>Open Settings</em> on the warning, or go to
 
 <p><strong>Speed or direction shows "—".</strong><br>
 Speed and direction come from GPS and need a clear view of the sky. Direction only appears
-once you are moving. Wi-Fi-only iPads do not have GPS and may not show speed or direction.</p>
+once you are moving; while stopped, your position shows as a dot instead of an arrow.
+Wi-Fi-only iPads do not have GPS and may not show speed or direction.</p>
 
 <p><strong>The street name says "Last known street."</strong><br>
 Some roads have no nearby addresses. The app shows the last named street (in orange) so you
 are never left with a blank — treat it as approximate.</p>
+
+<p><strong>How do I use StreetAware in CarPlay?</strong><br>
+Connect your iPhone to your car and open StreetAware on the car's screen. The map follows you
+and shows your street and estimated address. Drag the map to look around; tap the location
+button to recenter. Tap <em>Destinations</em> to start a route from a favorite, a recent
+destination, a pin, or a search (CarPlay may only allow typing while parked).</p>
+
+<p><strong>How do I save a favorite?</strong><br>
+On your iPhone, search for a place with the navigate button, then tap <em>Save as Favorite</em>
+in the route preview. Favorites appear in CarPlay under <em>Destinations</em>. Manage them in
+<em>Settings → Navigation</em>.</p>
+
+<p><strong>How do I drop a pin?</strong><br>
+Tap the pin button (on your iPhone's map or with the CarPlay map buttons) to drop a pin at your
+location, then choose why — for example "Return later" or "Vehicle of interest". Pins are
+temporary and disappear when the app is closed.</p>
+
+<p><strong>How do I turn off spoken directions?</strong><br>
+Use <em>Settings → Navigation → Spoken directions</em>, the speaker button during navigation on
+your iPhone, or the speaker button on the CarPlay screen. Your choice is remembered.</p>
+
+<p><strong>How do I change the map's colors?</strong><br>
+<em>Settings → Map → New map colors</em> sets the CarPlay map's colors (for example black with
+red streets for night). The iPhone map's look is set under <em>Apple map style</em>.</p>
+
+<p><strong>Some buildings don't show house numbers.</strong><br>
+House numbers on the CarPlay map come from OpenStreetMap, where coverage varies by town.
+Buildings without an address in that data are shown without a number.</p>
 
 <p><strong>How do I get mile markers?</strong><br>
 Open <em>Settings → Map → Mile markers</em> and tap <em>Download Iowa mile markers</em>.
@@ -149,7 +202,7 @@ Turn on <em>Settings → Display → Coordinates</em>, then press and hold the c
 map screen and choose <em>Copy coordinates</em>.</p>
 
 <p><strong>The map isn't following me.</strong><br>
-Moving the map stops following. Tap the location button in the bottom corner to recenter,
+Moving the map stops following. Tap the location button to recenter,
 or turn on <em>Settings → Camera → Auto-recenter</em>.</p>
 
 <h3>Contact support</h3>
@@ -157,8 +210,11 @@ or turn on <em>Settings → Camera → Auto-recenter</em>.</p>
 iOS version, and a short description of the problem.</p>
 
 <h3>Data credits</h3>
-<p>Maps and address data: Apple Maps. Mile markers: Iowa Department of Transportation
-reference post data, used under the
+<p>iPhone maps, address lookups, search, and routes: Apple Maps.
+CarPlay map: <a href="https://openfreemap.org/">OpenFreeMap</a>,
+© <a href="https://openmaptiles.org/">OpenMapTiles</a>,
+data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
+Mile markers: Iowa Department of Transportation reference post data, used under the
 <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>
 license.</p>
 
